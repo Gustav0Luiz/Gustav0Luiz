@@ -4,8 +4,7 @@
 </h1>
 
 <p align="center">
-  Computer Science student at UFMG, interested in Data Engineering,<br/>
-  software development and problem solving.
+  Data Engineer and Computer Science student at UFMG.
 </p>
 
 <p align="center">
@@ -27,27 +26,29 @@
 <h2 align="center">About Me</h2>
 
 <p align="center">
-  I started my journey by exploring different areas of software development,<br/>
-  building a strong foundation in programming and computer science.
+  I'm a Computer Science undergraduate at UFMG focused on Data Engineering,<br/>
+  with hands-on experience building data pipelines and ETL/ELT workflows.
 </p>
 
 <p align="center">
-  Today, my main focus is Data Engineering and the development<br/>
-  of reliable, scalable, and well-structured data solutions.
+  I work mainly with Python and SQL, using tools such as Apache Airflow, dbt,<br/>
+  PostgreSQL, DuckDB, and Docker for data ingestion, transformation,<br/>
+  orchestration, modeling, and analytical processing.
 </p>
 
 <p align="center">
-  I use this space to share projects, experiments, study notes,<br/>
-  academic work, and implementations from my learning journey.
+  I am also part of UFMG's Database and Artificial Intelligence Laboratory (LBD.IA),<br/>
+  where I have contributed to projects involving Data Lakes, ETL pipelines,<br/>
+  relational databases, and Text-to-SQL solutions using Large Language Models.
 </p>
 
 <br/>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Data%20Engineering-1f6feb?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Software%20Development-1f6feb?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Computer%20Science-1f6feb?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Problem%20Solving-1f6feb?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/ETL%20%2F%20ELT-1f6feb?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Data%20Pipelines-1f6feb?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Data%20Modeling-1f6feb?style=for-the-badge" />
 </p>
 
 <br/>
@@ -57,14 +58,13 @@
 <h2 align="center">Tech Stack</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,python,bash,postgres,docker,linux,git&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,bash,postgres,docker,linux,git&theme=dark" />
   <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apacheairflow/apacheairflow-original.svg" />
 </p>
 
 <p align="center">
-  <i>Some of the main technologies I use to study and develop my projects.</i>
+  <i>Some of the main technologies I use in Data Engineering projects and academic work.</i>
 </p>
-
 
 <br/>
 
@@ -73,8 +73,8 @@
 <h2 align="center">Repositories</h2>
 
 <p align="center">
-  Here you can find projects, experiments, academic work,<br/>
-  and implementations developed throughout my learning journey.
+  Here you can find Data Engineering projects, academic work,<br/>
+  data pipelines, experiments, and technical implementations.
 </p>
 
 <p align="center">
