@@ -1,10 +1,10 @@
 # Manutenção do perfil
 
-O `README.md` preserva os textos do perfil. As imagens têm versões clara e escura, selecionadas pelo tema do GitHub.
+O `README.md` preserva os textos do perfil. Parágrafos e seções usam a tipografia nativa do GitHub, alinhada à esquerda, sem quebras de linha forçadas ou espaçadores em SVG. As imagens têm versões clara e escura, selecionadas pelo tema do GitHub.
 
-- `profile/hero-*.svg`: nome e descrição com gradiente animado. Os textos continuam editáveis dentro dos SVGs.
-- `assets/tech-row-*.svg`: 16 tecnologias, em duas linhas com rótulos. Os SVGs incorporam os ícones e não dependem de um serviço de imagens.
-- `assets/icons/`: ícones originais para futuras alterações, com a licença do projeto.
+- `profile/intro-*.svg`: cabeçalho compacto e sem moldura, com nome e descrição em gradiente animado. Os textos continuam editáveis dentro dos SVGs.
+- As 16 tecnologias usam imagens individuais de 36 × 36 px em duas linhas. A largura dos ícones não aumenta com a tela.
+- `assets/icons/`: ícones locais usados diretamente no README, com a licença do projeto.
 - `profile/pacman-*.svg`: animações geradas com o calendário de contribuições de Gustav0Luiz. A primeira versão usa o calendário público obtido do GitHub em 18/12/2026 (UTC).
 - `scripts/generate-pacman.mjs`: baixa e verifica por SHA-256 uma revisão fixa do gerador e produz as duas animações. Requer Node.js 20 ou superior.
 

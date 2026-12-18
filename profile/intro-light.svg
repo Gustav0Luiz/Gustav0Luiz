@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="92" viewBox="0 0 620 92" role="img" aria-labelledby="title desc">
+<title id="title">Gustavo Ribeiro</title><desc id="desc">Data Engineer and Computer Science student at UFMG.</desc>
+<defs><linearGradient id="flow" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#1663ac"><animate attributeName="stop-color" values="#1663ac;#7445b9;#087f82;#1663ac" dur="12s" repeatCount="indefinite"/></stop><stop offset="50%" stop-color="#7445b9"><animate attributeName="stop-color" values="#7445b9;#087f82;#1663ac;#7445b9" dur="12s" repeatCount="indefinite"/></stop><stop offset="100%" stop-color="#087f82"><animate attributeName="stop-color" values="#087f82;#1663ac;#7445b9;#087f82" dur="12s" repeatCount="indefinite"/></stop></linearGradient></defs>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="0" y="44" font-size="36" font-weight="750" letter-spacing="-1.1" fill="url(#flow)">Gustavo Ribeiro</text>
+<text x="0" y="76" font-size="15" font-weight="500" fill="url(#flow)">Data Engineer and Computer Science student at UFMG.</text>
+</g></svg>
