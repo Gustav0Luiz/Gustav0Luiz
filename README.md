@@ -1,56 +1,93 @@
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./profile/intro-mobile-dark.svg">
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./profile/intro-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/intro-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./profile/intro-light.svg">
-  <img width="620" alt="Gustavo Ribeiro — Data Engineer and Computer Science student at UFMG." src="./profile/intro-light.svg">
-</picture>
+<h1 align="center">
+  Hi, I'm Gustavo
+  <img src="https://media0.giphy.com/media/L4ZI0w4waQ2vSkMgU9/200w.webp" width="55" align="center">
+</h1>
 
-<p><a href="https://gustavo-ribeiro.pages.dev">Explore meu portfólio ↗</a></p>
-
-<h3>About Me</h3>
-
-<p>I'm a Computer Science undergraduate at <strong>UFMG</strong> focused on <strong>Data Engineering</strong>, with hands-on experience building data pipelines and ETL/ELT workflows.</p>
-
-<p>I work mainly with <strong>Python and SQL</strong>, using tools such as Apache Airflow, dbt, PostgreSQL, DuckDB, and Docker for data ingestion, transformation, orchestration, modeling, and analytical processing.</p>
-
-<p>I am also part of UFMG's Database and Artificial Intelligence Laboratory (<strong>LBD.IA</strong>), where I have contributed to projects involving Data Lakes, ETL pipelines, relational databases, and Text-to-SQL solutions using Large Language Models.</p>
-
-<p><sub>Data Engineering &nbsp;·&nbsp; ETL / ELT &nbsp;·&nbsp; Data Pipelines &nbsp;·&nbsp; Data Modeling</sub></p>
-
-<h3>Tech Stack</h3>
-
-<p>Some of the main technologies I use in Data Engineering projects and academic work.</p>
-
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/python-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/icons/python-light.svg"><img src="./assets/icons/python-light.svg" width="36" height="36" alt="Python" title="Python"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/numpy-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/icons/numpy-light.svg"><img src="./assets/icons/numpy-light.svg" width="36" height="36" alt="NumPy" title="NumPy"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/pandas-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/icons/pandas-light.svg"><img src="./assets/icons/pandas-light.svg" width="36" height="36" alt="Pandas" title="Pandas"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/airflow-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/icons/airflow-light.svg"><img src="./assets/icons/airflow-light.svg" width="36" height="36" alt="Apache Airflow" title="Apache Airflow"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/dbtlabs-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/icons/dbtlabs-light.svg"><img src="./assets/icons/dbtlabs-light.svg" width="36" height="36" alt="dbt" title="dbt"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/postgresql-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/icons/postgresql-light.svg"><img src="./assets/icons/postgresql-light.svg" width="36" height="36" alt="PostgreSQL" title="PostgreSQL"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/mysql-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/icons/mysql-light.svg"><img src="./assets/icons/mysql-light.svg" width="36" height="36" alt="MySQL" title="MySQL"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/duckdb-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/icons/duckdb-light.svg"><img src="./assets/icons/duckdb-light.svg" width="36" height="36" alt="DuckDB" title="DuckDB"></picture><br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/aws-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/icons/aws-light.svg"><img src="./assets/icons/aws-light.svg" width="36" height="36" alt="AWS" title="AWS"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/docker-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/icons/docker-light.svg"><img src="./assets/icons/docker-light.svg" width="36" height="36" alt="Docker" title="Docker"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/linux-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/icons/linux-light.svg"><img src="./assets/icons/linux-light.svg" width="36" height="36" alt="Linux" title="Linux"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/bash-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/icons/bash-light.svg"><img src="./assets/icons/bash-light.svg" width="36" height="36" alt="Bash" title="Bash"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/git-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/icons/git-light.svg"><img src="./assets/icons/git-light.svg" width="36" height="36" alt="Git" title="Git"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/streamlit-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/icons/streamlit-light.svg"><img src="./assets/icons/streamlit-light.svg" width="36" height="36" alt="Streamlit" title="Streamlit"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/plotly-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/icons/plotly-light.svg"><img src="./assets/icons/plotly-light.svg" width="36" height="36" alt="Plotly" title="Plotly"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/pbi-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/icons/pbi-light.svg"><img src="./assets/icons/pbi-light.svg" width="36" height="36" alt="Power BI" title="Power BI"></picture>
+<p align="center">
+  Data Engineer and Computer Science student at UFMG.
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/pacman-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./profile/pacman-light.svg">
-  <img width="760" alt="Pac-Man eating the contributions from Gustav0Luiz’s GitHub calendar." src="./profile/pacman-light.svg">
-</picture>
+<p align="center">
+  <a href="https://gustavo-ribeiro.pages.dev">
+    <img src="https://img.shields.io/badge/Explore%20meu%20portf%C3%B3lio-135ee8?style=for-the-badge" />
+  </a>
+</p>
 
-<h3>Repositories</h3>
+<br/>
 
-<p>Here you can find Data Engineering projects, academic work, data pipelines, experiments, and technical implementations.</p>
+<p align="center">
+  <img width="580" height="300" alt="GitHub profile animation" src="https://github.com/user-attachments/assets/dbf028f0-6ea7-40cd-8b3e-8c924eceef8f" />
+</p>
 
-<p><a href="https://github.com/Gustav0Luiz?tab=repositories">View repositories ↗</a></p>
+<br/>
 
-<p><sub>Thanks for visiting my profile.</sub></p>
+<hr/>
+
+<h2 align="center">About Me</h2>
+
+<p align="center">
+  I'm a Computer Science undergraduate at UFMG focused on Data Engineering,<br/>
+  with hands-on experience building data pipelines and ETL/ELT workflows.
+</p>
+
+<p align="center">
+  I work mainly with Python and SQL, using tools such as Apache Airflow, dbt,<br/>
+  PostgreSQL, DuckDB, and Docker for data ingestion, transformation,<br/>
+  orchestration, modeling, and analytical processing.
+</p>
+
+<p align="center">
+  I am also part of UFMG's Database and Artificial Intelligence Laboratory (LBD.IA),<br/>
+  where I have contributed to projects involving Data Lakes, ETL pipelines,<br/>
+  relational databases, and Text-to-SQL solutions using Large Language Models.
+</p>
+
+<br/>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Data%20Engineering-1f6feb?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/ETL%20%2F%20ELT-1f6feb?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Data%20Pipelines-1f6feb?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Data%20Modeling-1f6feb?style=for-the-badge" />
+</p>
+
+<br/>
+
+<hr/>
+
+<h2 align="center">Tech Stack</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,bash,postgres,docker,linux,git&theme=dark" />
+  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apacheairflow/apacheairflow-original.svg" />
+</p>
+
+<p align="center">
+  <i>Some of the main technologies I use in Data Engineering projects and academic work.</i>
+</p>
+
+<br/>
+
+<hr/>
+
+<h2 align="center">Repositories</h2>
+
+<p align="center">
+  Here you can find Data Engineering projects, academic work,<br/>
+  data pipelines, experiments, and technical implementations.
+</p>
+
+<p align="center">
+  <a href="https://github.com/Gustav0Luiz?tab=repositories">
+    <img src="https://img.shields.io/badge/View%20repositories-0d1117?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+<br/>
+
+<p align="center">
+  <i>Thanks for visiting my profile.</i>
+</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Gustav0Luiz&label=Visualizações%20do%20perfil&color=135ee8&style=for-the-badge" />
+</p>
