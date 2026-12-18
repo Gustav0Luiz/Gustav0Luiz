@@ -1,11 +1,12 @@
-<h1 align="center">
-  Hi, I'm Gustavo
-  <img src="https://media0.giphy.com/media/L4ZI0w4waQ2vSkMgU9/200w.webp" width="55" align="center">
-</h1>
+<div align="center">
 
-<p align="center">
-  Data Engineer and Computer Science student at UFMG.
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./profile/hero-light.svg">
+  <img width="845" alt="Gustavo Ribeiro — Data Engineer and Computer Science student at UFMG." src="./profile/hero-light.svg">
+</picture>
+
+</div>
 
 <p align="center">
   <a href="https://gustavo-ribeiro.pages.dev">
@@ -57,14 +58,27 @@
 
 <h2 align="center">Tech Stack</h2>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,bash,postgres,docker,linux,git&theme=dark" />
-  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apacheairflow/apacheairflow-original.svg" />
-</p>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://go-skill-icons.vercel.app/api/icons?i=python,numpy,pandas,airflow,dbtlabs,postgresql,mysql,duckdb,aws,docker,linux,bash,git,streamlit,plotly,pbi&amp;theme=dark&amp;perline=16">
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=python,numpy,pandas,airflow,dbtlabs,postgresql,mysql,duckdb,aws,docker,linux,bash,git,streamlit,plotly,pbi&amp;theme=light&amp;perline=16">
+    <img width="815" alt="Python, NumPy, Pandas, Apache Airflow, dbt, PostgreSQL, MySQL, DuckDB, AWS, Docker, Linux, Bash, Git, Streamlit, Plotly, Power BI" src="https://go-skill-icons.vercel.app/api/icons?i=python,numpy,pandas,airflow,dbtlabs,postgresql,mysql,duckdb,aws,docker,linux,bash,git,streamlit,plotly,pbi&amp;theme=light&amp;perline=16">
+  </picture>
+</div>
 
 <p align="center">
   <i>Some of the main technologies I use in Data Engineering projects and academic work.</i>
 </p>
+
+<br/>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gustav0Luiz/Gustav0Luiz/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Gustav0Luiz/Gustav0Luiz/output/pacman-contribution-graph.svg">
+    <img width="815" alt="Animated GitHub contribution graph" src="https://raw.githubusercontent.com/Gustav0Luiz/Gustav0Luiz/output/pacman-contribution-graph.svg">
+  </picture>
+</div>
 
 <br/>
 
